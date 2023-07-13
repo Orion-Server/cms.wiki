@@ -31,7 +31,7 @@ The demo site can be accessed [here](https://orionprojects.net/).
 
 # ⚡ Installation Guide (Linux)
 
-1. [VPS Setup](https://github.com/nicollassilva/orioncms/wiki/Infra-Setup-%E2%80%90-Linux)
+1. [VPS Setup](https://github.com/nicollassilva/orioncms/wiki/1.1.-Infra-Setup-%E2%80%90-Linux)
 2. [CMS Setup](https://github.com/nicollassilva/orioncms/wiki/1.2.-CMS-Setup-%E2%80%90-Linux)
 3. [Imager Setup](https://github.com/nicollassilva/orioncms/wiki/1.3.-Imager-Setup-%E2%80%90-Linux)
 
