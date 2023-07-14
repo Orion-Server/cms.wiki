@@ -23,7 +23,7 @@ The demo site can be accessed [here](https://orionprojects.net/).
 4. 🌟 [What technologies are used in OrionCMS?](https://github.com/nicollassilva/orioncms/wiki#-what-technologies-are-used-in-orioncms)
 5. 📛 [I got an error, how to proceed?](https://github.com/nicollassilva/orioncms/wiki#-i-got-an-error-how-to-proceed)
 6. 🚀 [Contributors & Contribution Guide](https://github.com/nicollassilva/orioncms/wiki#-contributors-and-contribution-guide)
-7. ✍ [Leability Notice](https://github.com/nicollassilva/orioncms/wiki#leability-notice)
+7. ✍ [Leability Notice](https://github.com/nicollassilva/orioncms/wiki#-leability-notice)
 
 # 📣 OrionCMS Discord
 
