@@ -29,13 +29,22 @@ The demo site can be accessed [here](https://orionprojects.net/).
 
 * [Join the official OrionCMS server](https://discord.com/invite/Kb7USXupCT)
 
-# ⚡ Installation Guide (Linux)
+# ⚡ Installation Guide
+
+### Linux
 
 1. [VPS Setup](https://github.com/nicollassilva/orioncms/wiki/1.1.-Infra-Setup-%E2%80%90-Linux)
 2. [CMS Setup](https://github.com/nicollassilva/orioncms/wiki/1.2.-CMS-Setup-%E2%80%90-Linux)
 3. [Imager Setup](https://github.com/nicollassilva/orioncms/wiki/1.3.-Imager-Setup-%E2%80%90-Linux)
 
-Special thanks to **duckietm** who made a safe and easy tutorial for you.
+- Thanks to **duckietm** for making the Linux tutorials.
+
+### Windows
+
+1. [VPS Setup](#)
+2. [CMS Setup](#)
+
+- Thanks to **iKaioC** for making the Windows tutorials.
 
 # ✅ Supported Emulators
 
