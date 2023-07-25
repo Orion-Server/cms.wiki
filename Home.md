@@ -18,7 +18,7 @@ The demo site can be accessed [here](https://orionprojects.net/).
 # 🧾 Summary
 
 1. 📣 [OrionCMS Discord](https://github.com/nicollassilva/orioncms/wiki#-orioncms-discord)
-2. ⚡ [Installation Guide](https://github.com/nicollassilva/orioncms/wiki#-installation-guide-linux)
+2. ⚡ [Installation Guide](https://github.com/nicollassilva/orioncms/wiki#-installation-guide)
 3. ✅ [Supported Emulators](https://github.com/nicollassilva/orioncms/wiki#-supported-emulators)
 4. 🌟 [What technologies are used in OrionCMS?](https://github.com/nicollassilva/orioncms/wiki#-what-technologies-are-used-in-orioncms)
 5. 📛 [I got an error, how to proceed?](https://github.com/nicollassilva/orioncms/wiki#-i-got-an-error-how-to-proceed)
