@@ -44,7 +44,7 @@ The demo site can be accessed [here](https://orionprojects.net/).
 1. [VPS Setup (Windows 10)](https://github.com/nicollassilva/orioncms/wiki/1.4.-VPS-Setup-%E2%80%90-Windows-10)
 2. [VPS Setup (Windows Server)](https://github.com/nicollassilva/orioncms/wiki/1.5.-VPS-Setup-%E2%80%90-Windows-Server)
 3. [PHP Setup (Windows IIS)](https://github.com/nicollassilva/orioncms/wiki/1.6.-PHP-Setup-%E2%80%90-Windows-IIS)
-4. [CMS Setup](#)
+4. [CMS Setup](https://github.com/nicollassilva/orioncms/wiki/1.7.-CMS-Setup-%E2%80%90-Windows)
 
 - Thanks to **iKaioC** for making the Windows tutorials.
 
