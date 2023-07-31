@@ -46,7 +46,7 @@ The demo site can be accessed [here](https://orionprojects.net/).
 3. [PHP Setup (Windows IIS)](https://github.com/nicollassilva/orioncms/wiki/1.6.-PHP-Setup-%E2%80%90-Windows-IIS)
 4. [CMS Setup](https://github.com/nicollassilva/orioncms/wiki/1.7.-CMS-Setup-%E2%80%90-Windows)
 
-- Thanks to **iKaioC** for making the Windows tutorials.
+- Thanks to **Kaio** for making the Windows tutorials.
 
 # ✅ Supported Emulators
 
@@ -97,7 +97,7 @@ This project became a reality after the community started to believe in its pote
 * **Object** (DC: _dennisobject_)
 * **Duckietm** (DC: _duckietm_)
 * **Ekrisium** (DC: _Ekrisium#2786_)
-* **iKaioC** (DC: _kaioconde_)
+* **Kaio** (DC: _kaioconde_)
 
 # ✍ Leability Notice
 
