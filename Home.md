@@ -98,6 +98,7 @@ This project became a reality after the community started to believe in its pote
 * **Duckietm** (DC: _duckietm_)
 * **Ekrisium** (DC: _Ekrisium#2786_)
 * **Kaio** (DC: _kaioconde_)
+* **Lariesse** (DC: _lariesse_)
 
 # ✍ Leability Notice
 
