@@ -94,11 +94,12 @@ Coming soon...
 
 This project became a reality after the community started to believe in its potential. And in particular, the people below are amazing and participated in the development of the project.
 
-* **Object** (DC: _dennisobject_)
-* **Duckietm** (DC: _duckietm_)
-* **Ekrisium** (DC: _Ekrisium#2786_)
-* **Kaio** (DC: _kaioconde_)
-* **Lariesse** (DC: _lariesse_)
+* **Object** (DC: _dennisobject_) - DA translations and Docker file
+* **Duckietm** (DC: _duckietm_) - Linux/NGINX tutorials
+* **Ekrisium** (DC: _Ekrisium#2786_) - FR translations
+* **Kaio** (DC: _kaioconde_) - Windows/IIS tutorials
+* **Lariesse** (DC: _lariesse_) - TR translations
+* **Kamil** (DC:_kabooom2022_) - DE translations
 
 # ✍ Leability Notice
 
