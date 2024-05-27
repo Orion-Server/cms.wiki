@@ -27,7 +27,7 @@ The demo site can be accessed [here](https://orionprojects.net/).
 
 # 📣 OrionCMS Discord
 
-* [Join the official OrionCMS server](https://discord.com/invite/Kb7USXupCT)
+* [Join the official OrionCMS server](https://discord.gg/zsksUjfNrA)
 
 # ⚡ Installation Guide
 
@@ -52,7 +52,7 @@ The demo site can be accessed [here](https://orionprojects.net/).
 
 Currently, the only emulator supported by Orion is [Arcturus](https://git.krews.org/morningstar/Arcturus-Community).
 
-I have plans to bring Orion to **Comet** and **Plus**, and that won't take long. If you are interested in putting Orion on another emulator, join our [discord](https://discord.com/invite/Kb7USXupCT) and stay on top of updates.
+I have plans to bring Orion to **Comet** and **Plus**, and that won't take long. If you are interested in putting Orion on another emulator, join our [discord](https://discord.gg/zsksUjfNrA) and stay on top of updates.
 
 # 🌟 What technologies are used in OrionCMS?
 
@@ -80,7 +80,7 @@ If it is during the installation, remember that at each step there can be numero
 
 If your error was while using OrionCMS, and you are not sure what caused the error, we recommend that you take a print (if possible even a gif retracing the error step-by-step).
 
-After the steps above, contact us on [discord](https://discord.com/invite/Kb7USXupCT) to have support for your problem.
+After the steps above, contact us on [discord](https://discord.gg/zsksUjfNrA) to have support for your problem.
 
 # 🚀 Contributors and Contribution Guide
 
